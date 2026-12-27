@@ -2,10 +2,10 @@ function ExecuteScript(strId, triggerObject)
 {
   switch (strId)
   {
-      case "6Fdl5HtxFyZ":
+      case "6oZtikA3ndS":
         Script1(triggerObject);
         break;
-      case "6Ol0KJGqlXG":
+      case "5stoaBfFvHx":
         Script2(triggerObject);
         break;
   }
